@@ -1,0 +1,250 @@
+---
+title: 'TO MY MUSLIM FRIENDS: JESUS CHRIST IS CALLING YOU — THE PROMISE OF ETERNAL
+  LIFE'
+output:
+  word_document: default
+  html_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+To my dear friends who believe in Prophet Muhammad, I write this message with love, respect and a sincere desire that we may all seek the truth. My intention is not to condemn anyone or create hostility between religions, but to invite you to consider the person of Jesus Christ (Isa) and what both the Bible and the Qur'an say about Him.
+
+## **JESUS DECLARED THAT HE IS THE WAY TO THE FATHER.**
+
+In John 14:6, Jesus said:
+
+“I am the way, the truth, and the life: no man cometh unto the Father, but by me.”
+
+Jesus did not merely claim to show people the way; He declared that He Himself is the Way, the Truth and the Life. In John 11:25, He said, “I am the resurrection, and the life.”
+
+And what does He promise those who believe in Him?
+
+John 5:24 says:
+
+“Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life.”
+
+This is a remarkable promise: everlasting life through faith in Jesus Christ!
+
+**WHAT DOES THE QUR'AN SAY ABOUT JESUS?**
+
+Surah 3:45 calls Jesus the Messiah, Jesus son of Mary, and describes Him as “a Word from Allah.” Surah 4:171 also describes Him as the Messiah, a messenger of Allah, His Word directed to Mary and a Spirit from Him.
+
+These descriptions deserve serious reflection. In the Bible, John 1:1 declares that the Word was God, and John 1:14 says that the Word became flesh and dwelt among us. Christians believe that Jesus is the eternal Word of God who came into the world to save humanity.
+
+## **WHAT DOES THE QUR'AN SAY ABOUT HELL AND ITS PUNISHMENT?**
+
+Consider these passages:
+
+- **Surah 4:56:** Describes those who disbelieve in Allah's revelations as being punished in the Fire, with their skins replaced when they are burned so that they may taste the punishment.
+- **Surah 22:19–22:** Describes two opposing groups and the punishment prepared for those who disbelieve, including garments of fire and scalding water.
+- **Surah 19:71–72:** Says that everyone will come to Hell, after which Allah will save those who were righteous and leave the wrongdoers there.
+
+These are serious descriptions of divine judgment and punishment. Muslims interpret the passages in different ways, particularly concerning who will ultimately be saved.
+
+But consider the promise Jesus makes in the Gospel!
+
+While the Qur'an contains solemn warnings about Hell and its punishment, Jesus offers those who believe in Him the assurance of eternal life. John 3:16 declares:
+
+“For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”
+
+My question to you is this: Have you personally considered the promise Jesus makes to those who believe in Him?
+
+**WHAT ABOUT MUHAMMAD?**
+
+The Qur'an describes Muhammad as a messenger. In Surah 46:9, he is instructed to say:
+
+“I do not know what will be done with me or with you. I only follow that which is revealed to me, and I am not but a clear warner.”
+
+This statement must be understood in its context, but it presents an important point for reflection about the difference between the role of a messenger and the claims Jesus made about Himself.
+
+An authentic narration in Sahih al-Bukhari 4463 records that Muhammad's final words included: “O Allah! (Let me join) the Highest Companions.” I do not wish to misrepresent those words or pronounce judgment on his final destiny. However, I invite you to examine the promises Jesus made concerning eternal life.
+
+**MUHAMMAD HIMSELF IS DESCRIBED AS A HUMAN BEING WHO DEPENDS ON ALLAH**
+
+Consider what the Qur'an says about Muhammad in Surah Al-Kahf 18:110:
+
+**“Say, ‘I am only a man like you, to whom it has been revealed that your god is one God.’”**
+
+This is an important statement. Muhammad is presented as a human being who received revelation from Allah.
+
+Now consider Surah Al-Ahzab 33:56, which says:
+
+**“Indeed, Allah confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allah to confer] blessing upon him and ask [Allah to grant him] peace.”**
+
+There is also a remarkable prayer recorded in **Sahih al-Bukhari 3370**. When people asked Muhammad how they should pray for blessings upon him, he instructed them to say:
+
+**“O Allah! Send Your Mercy on Muhammad and on the family of Muhammad, as You sent Your Mercy on Abraham and on the family of Abraham...”**
+
+Think about this: Muhammad instructed his followers to ask Allah to grant him mercy and blessings, just as Abraham received mercy and blessings.
+
+This raises an important question for reflection: What is the difference between a messenger who directs people to God and Jesus Christ, who declares in John 14:6, **“I am the way, the truth, and the life: no man cometh unto the Father, but by me”?**
+
+As Christians, we believe Jesus was not merely another messenger seeking God's mercy. He is the Messiah, the Saviour and the eternal Word of God who came to give humanity eternal life.
+
+I invite you to examine these passages personally and consider the identity of Jesus Christ.
+
+## **A QUESTION ABOUT THE LOVE, MERCY AND NATURE OF GOD**
+
+If God is loving, merciful and compassionate, should people be killed, attacked or forced into submission simply because they do not share the same faith?
+
+I believe this is an important question that deserves honest reflection. A person's religious beliefs should not make them an enemy deserving of death. Genuine faith should come from conviction, understanding and a willing heart, not fear or coercion.
+
+When I read certain Qur'anic passages, such as Surah At-Tawbah 9:5, which speaks about killing certain polytheists, capturing them and laying ambushes for them, I find myself asking difficult questions. I also recognise that verses 9:4 and 9:6 provide important context about treaties and protection for those seeking safety. Nevertheless, the wording raises questions worth discussing.
+
+The Bible presents God's love and mercy as central to His character. Romans 5:8 says that God demonstrated His love for us while we were still sinners. Jesus also taught in Matthew 5:44, “Love your enemies, bless them that curse you, do good to them that hate you.”
+
+In John 18:36, Jesus said, “My kingdom is not of this world,” and in Matthew 26:52, He taught that those who take the sword will perish by the sword.
+
+My intention is not to attack anyone's faith or question the sincerity of Muslims. Rather, I invite everyone to reflect on an important question:
+
+**Does the religion we follow lead us to love, show mercy, respect human life and seek peace, even with those who disagree with us?**
+
+I believe that God's truth should draw people through love, conviction and the transforming power of His Word, not through intimidation or hatred.
+
+Let us be willing to examine the Scriptures, ask difficult questions and seek God sincerely, while treating one another with dignity and respect.
+
+## **THE INVOLVEMENT OF JINN AND SPIRITUAL BEINGS: WHO SHOULD WE SEEK HELP FROM?**
+
+To my dear Muslim friends, I would also like to raise an important question about the involvement of jinn in spiritual matters, particularly when people seek their assistance for protection, healing, wealth, knowledge, deliverance or other supernatural powers.
+
+The Qur'an itself acknowledges the existence of jinn and their interaction with human beings. However, I would like you to consider what it says about people who seek their assistance.
+
+In **Surah Al-Jinn 72:6**, we read:
+
+**“And there were men from mankind who sought refuge in men from the jinn, so they [only] increased them in burden.”** — Sahih International.
+
+This is a remarkable warning. It describes human beings seeking refuge in jinn, with the result being an increase in wrongdoing and burden.
+
+The Qur'an also describes jinn listening to its recitation and some of them believing in Allah (Surah 72:1–2). However, this does not mean that human beings should establish spiritual relationships with them or depend on them for help.
+
+My question is simple: If you believe in the Almighty God, why seek assistance from supernatural beings whose intentions and spiritual nature you cannot fully establish? Why not seek protection, healing, guidance and deliverance directly from God?
+
+**WHAT DOES THE BIBLE SAY ABOUT SEEKING HELP FROM SPIRITS?**
+
+The Bible gives a serious warning against consulting spirits, practising divination and seeking supernatural guidance through forbidden spiritual sources.
+
+Deuteronomy 18:10–12 warns against sorcery, divination, witchcraft and consulting the dead.
+
+In 1 John 4:1, the Bible says:
+
+**“Beloved, believe not every spirit, but try the spirits whether they are of God.”**
+
+This teaches us that not every supernatural manifestation should be trusted or accepted as coming from God.
+
+Ephesians 6:12 further explains that our struggle is not merely against human beings, but against spiritual forces of evil.
+
+**WHAT IS THE DESTINY OF EVIL SPIRITS?**
+
+The Bible describes the devil and his angels as facing eternal judgment.
+
+Matthew 25:41 records Jesus saying:
+
+**“Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.”**
+
+Revelation 20:10 also describes the final judgment of the devil.
+
+This raises an important theological question: If a spirit belongs to the kingdom of Satan and is opposed to God, why would a person seek its assistance?
+
+The Bible does not explicitly discuss Islamic jinn by name or declare that every being called a jinn is a fallen angel. However, it clearly warns against seeking help from evil spirits and teaches that Satan and his rebellious angels face judgment.
+
+**MY APPEAL TO MY MUSLIM FRIENDS**
+
+Please do not place your confidence in jinn, spiritual intermediaries, mysterious powers or supernatural beings. Do not allow the desire for healing, protection, wealth or knowledge to lead you into spiritual dependence on forces that may deceive you.
+
+The Bible teaches that our help comes from the Lord.
+
+Psalm 121:2 declares:
+
+**“My help cometh from the LORD, which made heaven and earth.”**
+
+And James 4:7 says:
+
+**“Submit yourselves therefore to God. Resist the devil, and he will flee from you.”**
+
+As Christians, we believe that Jesus Christ has authority over evil spirits and that our confidence, deliverance and salvation are found in Him.
+
+My dear friends, seek God Himself, not spiritual beings. Seek the Creator, not created beings. Seek the One who gives life, not supernatural powers that may lead you away from Him.
+
+**Why seek help from spirits when you can call upon the living God?**
+
+This is not an invitation to fear or hate anyone. It is an invitation to examine where we place our spiritual confidence and to seek God sincerely.
+
+## **JESUS CHRIST: HIS DEATH, RESURRECTION AND ETERNAL SIGNIFICANCE**
+
+There is another remarkable subject I invite my Muslim friends to examine: What does the Qur'an say about the death and raising of Jesus?
+
+In **Surah Maryam 19:33**, Jesus speaks about three significant events:
+
+“Peace is on me the day I was born, and the day I die, and the day I am raised alive.”
+
+In **Surah Al-Imran 3:55**, Allah tells Jesus:
+
+“O Jesus! I will take you and raise you up to Myself...” 
+
+And in **Surah An-Nisa 4:157–158**, the Qur'an says that Jesus was not killed or crucified by His opponents, but that Allah raised Him to Himself.
+
+These passages raise important questions about the identity and destiny of Jesus. Muslims generally understand that Jesus was raised by Allah and will return before the Day of Judgment. Christians, however, believe that Jesus truly died on the cross, was buried and rose bodily from the dead on the third day.
+
+The Bible records Jesus saying in John 11:25:
+
+**“I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.”**
+
+And Romans 10:9 declares that if we confess Jesus as Lord and believe that God raised Him from the dead, we shall be saved.
+
+My dear friends, consider this: Jesus does not merely point towards eternal life; He declares that He is the Resurrection and the Life. He invites humanity to receive life through Him.
+
+I encourage you to examine these passages personally, compare what the Scriptures say and sincerely seek God's guidance. Do not reject the opportunity to know Jesus Christ without first considering His claims.
+
+## **WHAT DOES THE QUR'AN SAY ABOUT THE GOSPEL? A QUESTION WORTH REFLECTING ON**
+
+There is another passage in the Qur'an that I would like my Muslim friends to consider carefully.
+
+In **Surah Al-Ma'idah 5:68**, Muhammad is instructed to tell the People of the Scripture (Jews and Christians):
+
+**“O People of the Scripture, you are [standing] on nothing until you uphold the Torah, the Gospel, and what has been revealed to you from your Lord.”** — Sahih International.
+
+Consider what this verse says. It directs the People of the Scripture to uphold the Torah and the Gospel. Furthermore, in **Surah Al-Ma'idah 5:47**, it says:
+
+**“And let the People of the Gospel judge by what Allah has revealed therein.”**
+
+These passages raise an important question: If Christians were instructed to uphold the Gospel and judge by what Allah had revealed in it, why should we not carefully examine the Gospel and listen to what Jesus Himself taught?
+
+The Gospel of John records Jesus declaring:
+
+**“I am the way, the truth, and the life: no man cometh unto the Father, but by me.” — John 14:6.**
+
+Jesus also promised:
+
+**“He that believeth on me hath everlasting life.” — John 6:47.**
+
+As Christians, we believe that Jesus is the Messiah, the Saviour and the eternal Word of God. His message is not merely a call to follow a religious system; it is an invitation to receive forgiveness, reconciliation with God and eternal life through Him.
+
+My dear Muslim friends, I encourage you to read the Gospel of Jesus Christ for yourselves. Do not rely solely on what others tell you about Christianity. Examine the actual words of Jesus, consider His claims and ask God sincerely to reveal the truth to you.
+
+**If the Qur'an itself directs the People of the Gospel to uphold the Gospel, should we not take the time to examine what that Gospel actually teaches about Jesus Christ?**
+
+This is an invitation to sincere reflection, not an attack on anyone's faith.
+
+May we all seek the truth with humility, love and an open heart.
+
+## **MY DEAR FRIENDS, JESUS CHRIST IS CALLING YOU!**
+
+I invite you to read the Gospel of John, particularly chapters 1, 3, 5, 10, 11 and 14. Examine what Jesus said about His identity, His death, His resurrection and the eternal life He offers.
+
+Christianity presents Jesus not merely as another prophet pointing towards salvation, but as the Messiah, the Saviour and the eternal Word of God who came into the world to redeem humanity from sin.
+
+You do not have to hate Muhammad, disrespect Muslims or develop hostility towards another religion to investigate the claims of Jesus. Seek the truth with an open heart. Read the Scriptures and ask God to guide you.
+
+My prayer is that you will come to know Jesus Christ personally and receive the gift of eternal life through Him.
+
+**Jesus is the Way. Jesus is the Truth. Jesus is the Life.**
+
+May God guide us all to the truth.
+
+*John 14:6 | John 3:16 | John 5:24 | Qur'an 3:45 | Qur'an 4:171 | Qur'an 4:56 | Qur'an 22:19–22*
+
+
+*If Jesus is described in the Qur'an as the Messiah, the Word from Allah, and one whom Allah raised to Himself, have you taken time to examine why He occupies such a unique place in both the Qur'an and the Bible?*
