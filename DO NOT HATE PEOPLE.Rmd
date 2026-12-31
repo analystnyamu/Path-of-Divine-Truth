@@ -1,13 +1,17 @@
 ---
-title: "DO NOT HATE PEOPLE: HATE EVIL, BUT LOVE HUMANITY"
+title: 'DO NOT HATE PEOPLE: HATE EVIL, BUT LOVE HUMANITY'
 author: "Martin Nyamu"
 date: "2026-12-29"
-output: html_document
+output:
+  word_document: default
+  html_document: default
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
+
+**Understanding the difference between hating wickedness and loving the people God desires to save.**
 
 ## Introduction
 
@@ -41,9 +45,9 @@ Our real enemy is the devil, Satan, who opposes God, promotes evil, and seeks to
 
 Think about this for a moment.
 
-Even the person you consider your worst enemy, the person who has betrayed you, the one who has deeply wounded you, a murderer, or even someone practising witchcraft, is still a human being created by God.
+Even the person you consider your worst enemy, the person who has betrayed you, the one who has deeply wounded you, a murderer, or even someone practicing witchcraft, is still a human being created by God.
 
-This does not mean that evil actions should be excused, tolerated, or left unchallenged. A murderer must be held accountable. Someone who abuses others must face justice. Those who practise evil must be called to repentance.
+This does not mean that evil actions should be excused, tolerated, or left unchallenged. A murderer must be held accountable. Someone who abuses others must face justice. Those who practice evil must be called to repentance.
 
 But we must distinguish between condemning evil and hating the human being.
 
@@ -107,39 +111,92 @@ Remember what Romans 12:21 (KJV) teaches:
 
 > Be not overcome of evil, but overcome evil with good.
 
-Do not allow someone else's wrongdoing to turn you into another person who practises wrongdoing.
+Do not allow someone else's wrongdoing to turn you into another person who practices wrongdoing.
 
-## 3. ANGER AND UNFORGIVENESS CAN GIVE THE DEVIL A FOOTHOLD
+## 2. FORGIVENESS DOES NOT MEAN ABANDONING WISDOM
 
-One of the most dangerous things we can do is allow anger to remain in our hearts until it develops into bitterness, resentment, hatred, and unforgiveness.
+One of the greatest misunderstandings about forgiveness is the assumption that forgiving someone means allowing them to continue having the same access to your life, making the same demands, or treating you the same way they did before.
 
-Ephesians 4:26–27 (KJV) says:
+That is not what biblical forgiveness means.
 
-> Be ye angry, and sin not: let not the sun go down upon your wrath:
->
-> Neither give place to the devil.
+**You can forgive someone without giving them permission to hurt you again.**
 
-This is a very important Scripture.
+Forgiveness does not mean that you must do everything those who hate you request. It does not mean that you should collaborate with people in their wrongdoing, allow them to manipulate you, or make yourself available for exploitation simply because you have chosen to forgive them.
 
-Notice the connection between unresolved anger and giving the devil a place in our lives.
+Sometimes, people use forgiveness as an opportunity to take advantage of others. They know you are a Christian, and therefore they expect you to tolerate everything they do. Whenever you raise concerns about their behaviour, they remind you that you are supposed to forgive. They may even accuse you of being unchristian when you establish boundaries.
 
-Anger itself is not necessarily sinful. There are situations where anger is a natural response to injustice, oppression, abuse, or wrongdoing. Even Jesus demonstrated righteous anger against wrongdoing.
+But we must understand that forgiveness and foolishness are not the same thing.
 
-However, anger becomes dangerous when we allow it to control our thoughts, decisions, relationships, and behaviour.
+Jesus taught us to love our enemies, pray for those who persecute us, and overcome evil with good (Matthew 5:44; Romans 12:20–21). However, nowhere does this mean that we should surrender our ability to exercise wisdom and discernment.
 
-When we continuously entertain thoughts of revenge, rehearse the wrongs people have committed against us, wish them evil, and refuse to forgive, we create an environment in which the enemy can exploit our weaknesses.
+In fact, Jesus Himself demonstrated this balance.
 
-The devil does not always need to introduce an entirely new temptation. Sometimes he takes something that has already happened in our lives and uses it to develop bitterness, division, hatred, and destruction.
+John 2:24–25 tells us that Jesus did not commit Himself to certain people because He knew what was in humanity. He understood people's hearts and was not deceived by outward appearances.
 
-A person who was once loving can become hostile. Someone who was once peaceful can become aggressive. A person who previously enjoyed fellowship with others can become isolated because of resentment.
+If Jesus understood the importance of discernment, why should we assume that being forgiving means abandoning discernment?
 
-Eventually, hatred begins to influence how that person sees everyone around them.
+### Forgiveness Does Not Mean Remaining in an Abusive or Unfaithful Marriage
 
-They suspect everyone. They interpret every disagreement as an attack. They struggle to celebrate other people's success. They become uncomfortable when those they dislike experience blessings.
+Consider a marriage in which a husband continually abuses his wife physically or emotionally. Perhaps he is unfaithful, manipulative, threatening, or consistently disrespectful. Whenever his wife raises concerns, he apologises and promises to change, but the same behaviour continues.
 
-This is how bitterness can gradually take control of someone's life.
+Should she simply tolerate everything because she is a Christian and has been called to forgive?
 
-**Never allow an offence committed against you to become a permanent residence for hatred in your heart.**
+The same question applies to a wife who continually abuses, manipulates, betrays, or mistreats her husband.
+
+**Forgiving your spouse does not mean giving them unlimited opportunities to hurt you.** Neither does it mean pretending that wrongdoing is acceptable or that serious marital problems should be ignored.
+
+For example, you may forgive an unfaithful husband or wife, but that does not mean you must immediately restore the relationship to its former state, pretend the betrayal never happened, or continue exposing yourself to repeated infidelity. If your spouse is unwilling to abandon the behaviour, refuses to acknowledge the wrongdoing, shows no genuine remorse, or continues living as though their actions have no consequences, you must exercise wisdom.
+
+You can forgive without pretending that trust has been restored. You can release bitterness without continuing to expose yourself to destructive behaviour. You can desire your spouse's salvation and transformation while establishing appropriate boundaries to protect yourself.
+
+However, we must be careful not to make it sound as though every marriage experiencing infidelity, abuse, or serious difficulties must come to an end. **Marriage is a covenant worth praying for, fighting for, and seeking to restore wherever restoration is possible.**
+
+None of us is perfect. Some people may have made unwise decisions when choosing their life partners. Others may have entered marriage without fully understanding the character, weaknesses, or family patterns of the person they married. Some only discover serious challenges after they begin living together. Nevertheless, making a wrong choice does not mean that God has abandoned you or that your marriage is beyond His power to restore.
+
+When you cry out to God for help, He is able to intervene, convict hearts, transform character, and bring people to genuine repentance. A difficult marriage may sometimes be the consequence of an unwise decision, but that does not mean God cannot bring healing and restoration. You may have to endure a difficult season and learn important lessons along the way, but do not conclude that your situation is beyond God's reach. Continue seeking Him for wisdom, strength, direction, and the transformation of your home.
+
+Where both partners are willing to address their shortcomings, there is room to seek restoration through prayer, honest communication, godly counsel, and appropriate marriage counselling. Both should be willing to acknowledge their contributions to the problems, where applicable, and take responsibility for rebuilding the relationship.
+
+**Sometimes, however, wisdom requires temporary separation rather than continued exposure to a destructive situation.**
+
+If you are experiencing physical or emotional abuse, forgiving your spouse does not mean you must continue living in the same environment or expose yourself to further harm. You may temporarily remove yourself from that situation, seek support, and work towards resolving the matter from a place of safety. You can continue praying for your spouse while allowing them the opportunity to confront their behaviour and seek genuine transformation.
+
+A temporary separation does not necessarily mean that you have abandoned your marriage. It can provide an opportunity for reflection, accountability, counselling, prayer, and meaningful change. It may also help both partners understand the seriousness of what has happened and what must change before they can safely rebuild their life together.
+
+Nevertheless, do not confuse faith with recklessness. **If your partner is violent or poses a serious threat to your life, do not wait until you are killed before seeking safety. Leave the dangerous environment immediately and seek help from trusted people and the appropriate authorities.** Your life matters. You can forgive someone, pray for their transformation, and still maintain physical distance while your safety is at risk.
+
+Returning to live together should not be based on promises alone. It should follow genuine remorse, demonstrated change, and a consistent commitment to ending the harmful behaviour. Trust may take considerable time to rebuild, and reconciliation should never be forced while the danger or destructive behaviour continues.
+
+**There is a difference between someone who is sorry because they were caught and someone who is genuinely repentant because they recognize the wrong they have committed.**
+
+Genuine repentance should be demonstrated through actions, not merely words. A spouse who sincerely desires restoration should be willing to:
+
+- Acknowledge the wrongdoing without making excuses or shifting blame.
+- Renounce the unfaithful, abusive, or destructive behaviour rather than merely promising to stop.
+- Demonstrate genuine remorse and take responsibility for the pain caused.
+- Become transparent and accountable in ways appropriate to rebuilding trust.
+- Show consistent behavioural change over time.
+- Be willing to seek appropriate pastoral or professional counselling where necessary.
+
+These things take time. Trust that has been broken through repeated betrayal cannot automatically be restored through a single apology. The innocent spouse should not be pressured into immediate reconciliation simply because the other person has apologised or because people in the Church insist that a Christian must tolerate everything.
+
+Likewise, a genuinely repentant spouse should not automatically be denied the opportunity to demonstrate transformation. Where there is sincere repentance and sustained change, the marriage can begin a process of restoration. We should leave room for God's transforming work rather than assuming that a person can never change.
+
+There is also another difficult situation we must acknowledge: sometimes one partner has already decided to leave the marriage. If this happens, do not respond hastily with anger, threats, bitterness, or retaliation. Where possible, approach them with wisdom, humility, and love. Try to understand what has led them to that decision. Communicate your willingness to address the problems, remind them of the commitment you both made before God, and encourage them to reconsider. Where appropriate, seek the help of mature Christian counsellors or trusted spiritual leaders who can help both of you work through the situation.
+
+However, you must recognize that you cannot force another person to remain in a marriage or compel them to honour a covenant they have chosen to abandon. They may already have become emotionally attached to someone else, entered another relationship, or reached a point where they no longer understand or value the seriousness of the marriage covenant. You can plead, pray, seek counsel, and make every reasonable effort towards reconciliation, but you cannot make the decision for them.
+
+If they remain unwilling to listen and firmly choose to leave, you may eventually have to accept that you have done what you reasonably could and entrust the matter to God. Do not allow their decision to destroy your life through bitterness, desperation, or endless self-blame. Continue seeking God's guidance for the way forward. You are responsible for your own faithfulness, but you cannot make another person faithful.
+
+We must therefore understand that forgiveness, reconciliation, and trust are not exactly the same thing. Colossians 3:13 teaches us to forgive one another as Christ forgave us. Luke 17:3–4 also teaches us about confronting wrongdoing and the importance of repentance.
+
+Forgiveness releases personal vengeance and refuses to nurture hatred. Reconciliation involves the restoration of a relationship through mutual willingness and responsibility. Trust is rebuilt through consistent conduct over time.
+
+**You can forgive your husband or wife today without pretending that everything is alright. You can desire the restoration of your marriage while requiring genuine repentance and demonstrated change before rebuilding the same level of trust and intimacy. You can pray for your spouse, believe God for their transformation, and still exercise wisdom while waiting for that transformation to become evident.**
+
+That is not hatred. That is wisdom.
+
+Marriage is sacred, and we should not be quick to abandon it whenever difficulties arise. We should pray for our spouses, seek God's intervention, and do everything reasonably possible to pursue restoration. At the same time, preserving a marriage should never mean protecting unfaithfulness, enabling abuse, or sacrificing a person's safety and dignity. God's desire is not merely for two people to remain under the same roof, but for them to build a home characterised by faithfulness, love, respect, safety, and mutual responsibility.
 
 ## 4. CAIN: WHEN ANGER BECAME AN OPPORTUNITY FOR SIN
 
@@ -279,19 +336,19 @@ Do not allow an unresolved offence to become a barrier in your walk with Him.
 
 ## 7. THE SPIRITUAL AND EMOTIONAL CONSEQUENCES OF HATRED
 
-Hatred is not harmless.
+Hatred is not harmless. It affects the way we think, behave, relate to others, and experience life. More importantly, it can create spiritual vulnerability that the enemy seeks to exploit.
 
-It affects the way we think, behave, relate to others, and experience life.
+When someone continually entertains anger, refuses to forgive, and allows bitterness to take root, the consequences can extend far beyond the original offence. What begins as disappointment, betrayal, rejection, or humiliation can gradually develop into resentment, hatred, and an unhealthy preoccupation with the person who caused the pain.
 
-A person who continually entertains hatred may find it difficult to experience peace. They may struggle with anxiety, emotional distress, resentment, isolation, and persistent thoughts about the person who wronged them.
+A person may spend years mentally revisiting the same painful experiences. They repeatedly imagine confrontations, arguments, revenge, and punishment. They may find themselves constantly thinking about what someone did to them, what they should have said, or how they would respond if they encountered that person again.
 
-Some people spend years mentally revisiting the same painful experiences. They repeatedly imagine confrontations, arguments, revenge, and punishment.
+Even when the offender is absent, the offence continues occupying the victim's thoughts.
 
-Even when the person who offended them is absent, that person's actions continue to occupy their minds.
+This is one of the tragedies of unforgiveness: **the person who hurt you may have moved on, but you remain emotionally imprisoned by what they did.**
 
-This is one of the tragedies of unforgiveness: the person who hurt you may have moved on, but you remain emotionally trapped in the experience.
+### The root of bitterness
 
-Spiritually, Scripture warns us about the destructive influence of bitterness.
+The Bible gives us a serious warning about allowing bitterness to develop within our hearts.
 
 Hebrews 12:15 (KJV) says:
 
@@ -299,31 +356,93 @@ Hebrews 12:15 (KJV) says:
 
 Notice the expression, "root of bitterness."
 
-Bitterness does not always begin as hatred. Sometimes it begins with disappointment, betrayal, rejection, humiliation, or an unresolved disagreement.
+A root develops beneath the surface before its effects become visible. In the same way, bitterness may begin quietly within someone's heart. It may start with disappointment, betrayal, rejection, humiliation, or an unresolved disagreement. However, when these experiences are continually entertained without forgiveness, they can develop into something that influences a person's entire life.
 
-If it is continually entertained, it can grow into something that affects not only the individual but also other relationships.
+A bitter person may begin interpreting everything through the pain they experienced. They may become suspicious of others, struggle to maintain healthy relationships, spread accusations, create divisions, and influence people who had nothing to do with the original offence.
 
-A bitter person may begin spreading accusations, creating divisions, influencing others to take sides, and destroying relationships that have nothing to do with the original offence.
+Sometimes, the bitterness of one person affects an entire family. Children may grow up listening to one parent's hatred towards the other. Relatives may become divided into opposing sides. Friendships may be destroyed because someone has allowed an old offence to determine how they treat everyone around them.
 
-This is why we must deal with bitterness before it grows.
+This is why Scripture warns us not only about the individual consequences of bitterness but also about how it can defile many others.
 
-### What about depression and spiritual oppression?
+We must understand that the enemy does not always need to introduce a completely new problem into someone's life. Sometimes, he takes advantage of an existing wound that a person has refused to surrender to God.
 
-The Bible also records situations in which people experienced severe spiritual distress. King Saul's experience in First Samuel is one example.
+### Anger, unforgiveness, and the enemy's opportunity
 
-Scripture teaches that spiritual forces can influence and torment human beings. However, we must be careful not to assume that every person experiencing depression, anxiety, unusual behaviour, or suicidal thoughts is under demonic influence.
+Ephesians 4:26–27 (KJV) says:
 
-Depression is a genuine mental health condition. It can involve psychological, biological, social, and other contributing factors. It is not evidence that someone has failed spiritually, nor should we automatically attribute it to an evil spirit.
+> Be ye angry, and sin not: let not the sun go down upon your wrath: Neither give place to the devil.
 
-At the same time, Christians can pray for people experiencing emotional and psychological suffering, encourage them, offer fellowship, and support them spiritually.
+This Scripture reveals an important spiritual principle: anger must not be allowed to become an opportunity for the devil.
 
-We should also encourage appropriate professional care. Someone experiencing persistent depression or thoughts of suicide needs compassionate support and qualified mental health assistance. Prayer and professional treatment are not enemies.
+Notice that the Bible does not say that every experience of anger is sinful. There are situations in which anger arises because we have witnessed injustice, betrayal, or wrongdoing. However, what we do with that anger matters.
 
-We must never condemn people who are struggling or tell them that their suffering is simply a consequence of insufficient faith.
+When anger is continually entertained, when we refuse to forgive, and when resentment becomes part of our daily thinking, we create room for destructive thoughts and behaviours to take root.
 
-The important spiritual lesson is that we should not give hatred, bitterness, and unforgiveness room to dominate our lives.
+The enemy takes advantage of human vulnerability. A person consumed by hatred may begin entertaining thoughts of revenge, violence, destruction, and even self-harm. They may become so preoccupied with their pain that they struggle to exercise sound judgement. Instead of responding according to God's Word, they may increasingly react according to their emotions.
 
-God desires our wholeness. We should seek His help in every area of our lives, including our emotional and spiritual well-being.
+This is one reason we must not allow anger to become our master.
+
+The devil seeks to destroy what God has established. He wants to turn spouses against each other, children against parents, siblings against siblings, friends against friends, and human beings against one another. When hatred takes control of someone's heart, that person may eventually become an instrument of the very destruction the enemy desires.
+
+This is why forgiveness is not a minor Christian principle. It is part of protecting our hearts and refusing to cooperate with the enemy's destructive agenda.
+
+### How Hatred and Bitterness Can Affect Your Mind and Spiritual Life
+
+Hatred, prolonged anger, and unforgiveness can have consequences that extend beyond our relationships with other people. When someone continually carries resentment, refuses to release past offences, and allows bitterness to take root, the effects can gradually influence their emotional well-being, thought patterns, behaviour, and relationship with God.
+
+Consider someone who has been deeply betrayed, rejected, humiliated, or mistreated. Instead of surrendering the pain to God, they continually revisit what happened. They replay the conversations, remember the offences, imagine confrontations, and develop resentment towards the person who hurt them. With time, their anger may extend beyond the original offender. They begin suspecting everyone, interpreting other people's actions negatively, and expecting to be hurt again.
+
+Eventually, they may become defensive, withdrawn, suspicious, and unable to trust even those who genuinely care about them. Some become bitter towards their families, friends, spouses, and even people who had nothing to do with their original suffering.
+
+What is even more troubling is that this bitterness can eventually affect their relationship with God and their perception of themselves. They may begin asking why God allowed them to suffer, why He did not intervene, or why their prayers were seemingly unanswered. Some become angry with God, withdraw from fellowship, struggle to pray, and lose the desire to read Scripture. Others begin condemning themselves, believing they are worthless, unlovable, or undeserving of happiness.
+
+This is how an unresolved wound can gradually affect a person's entire life.
+
+In some cases, prolonged emotional distress may contribute to serious mental health difficulties, including depression and anxiety. A person may lose interest in activities they once enjoyed, struggle with sleep, experience persistent sadness, become socially isolated, or find it increasingly difficult to concentrate and make decisions. Severe mental health difficulties can sometimes involve experiences such as hearing voices, seeing things others do not see, or having thoughts of self-harm.
+
+We should not assume that every person experiencing these conditions is suffering because they have failed to forgive someone. Depression and other mental health conditions can have many contributing factors, and their presence does not prove that someone is under demonic influence. Nevertheless, we must recognize that a person whose life has become dominated by bitterness, despair, isolation, and hopelessness may be particularly vulnerable to destructive thoughts, harmful decisions, and the enemy's attempts to exploit their suffering.
+
+Think about someone who has become so bitter that they cannot receive correction, interpret genuine concern as hostility, or accept love from those around them. They may reject help because they suspect everyone has an ulterior motive. Even when someone approaches them with kindness, they respond defensively because their experiences have conditioned them to expect betrayal. Their pain has become the lens through which they interpret everything.
+
+This is why we must not allow hatred and bitterness to take control of our hearts. The enemy takes advantage of human vulnerability, and Scripture warns us not to give him an opportunity.
+
+Ephesians 4:26–27 (KJV) says:
+
+> Be ye angry, and sin not: let not the sun go down upon your wrath: Neither give place to the devil.
+
+Notice that Scripture connects unresolved anger with giving place to the devil. When we continually entertain resentment, revenge, hatred, and unforgiveness, we risk allowing these things to influence our decisions, relationships, and spiritual lives.
+
+The solution is not to pretend that the pain never happened. Neither is it to condemn people who are struggling emotionally or mentally. Rather, we must learn to bring our wounds before God, acknowledge the bitterness we have allowed to grow, repent where we have sinned, and ask Him to help us forgive those who have wronged us.
+
+If you are struggling with depression, persistent hopelessness, or thoughts of harming yourself, please seek help rather than suffering in silence. Speak to someone you trust, seek appropriate professional care, and allow mature believers to support you in prayer. If you are hearing voices commanding you to harm yourself or others, or feel unable to keep yourself safe, seek urgent assistance. You do not have to face such suffering alone.
+
+Our churches and families should also learn to respond with compassion rather than condemnation. Instead of labelling someone who is struggling as faithless, rebellious, or possessed, we should offer love, prayer, practical support, and appropriate help.
+
+Above all, we must continually return our hearts to Christ. Through Him, we can learn to release resentment, forgive those who have hurt us, receive God's love, and rediscover the peace that bitterness has gradually taken away.
+
+**Do not allow the pain someone caused you to become the reason you lose your ability to love, trust, pray, and experience the goodness of God. The enemy may have used someone's wrongdoing to wound you, but do not allow that wound to become the instrument through which he continues destroying your life.**
+
+### The way back to peace: repentance, forgiveness, and surrender to Christ
+
+What, then, should we do when anger, bitterness, and hatred begin taking control of our lives?
+
+The answer begins with returning to God.
+
+We must be willing to examine our hearts, acknowledge where we have allowed resentment to grow, repent of hatred and revenge, and surrender our pain to Christ. We must learn to forgive those who have wronged us, not because their actions were acceptable, but because we refuse to allow their wrongdoing to determine the condition of our hearts.
+
+Ephesians 4:31–32 (KJV) says:
+
+> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice: And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.
+
+Notice that Scripture does not merely tell us to stop hating. It calls us to put away bitterness, wrath, anger, and malice and to replace them with kindness, tenderheartedness, and forgiveness.
+
+This transformation requires more than human determination. We need the grace of God and the work of the Holy Spirit in our lives. When we surrender completely to Christ, He teaches us to respond differently, to love where we once hated, to forgive where we once desired revenge, and to seek peace where we once entertained destruction.
+
+Prayer, repentance, forgiveness, and surrender to Christ are essential to our spiritual restoration. Where someone is also experiencing depression or other serious mental health difficulties, these spiritual steps should be accompanied by appropriate professional care. God can work through prayer, the support of His people, medical treatment, and other means of help.
+
+We must never forget that **God does not desire to see us imprisoned by hatred, bitterness, or the wounds inflicted by other people. He desires to restore our hearts and teach us to walk in His love.**
+
+Do not allow someone else's wrongdoing to turn you into a person who continually practices the very evil you condemn. Forgive, surrender your pain to God, seek the help you need, and refuse to give the enemy an opportunity to use your wounds against you.
 
 ## 8. THE DEVIL WANTS TO DESTROY RELATIONSHIPS, FAMILIES, AND HUMANITY
 
@@ -339,7 +458,7 @@ One of the ways this destruction manifests itself is through broken relationship
 
 Think about how many families have been divided because of hatred.
 
-A brother hates his brother. A sister refuses to speak to her sister. Parents and children become enemies. Relatives compete against one another. Married couples become hostile. Church members turn against one another.
+A brother hates his brother. A sister refuses to speak to her sister/brother. Parents and children become enemies. Relatives compete against one another. Married couples become hostile. Church members turn against one another.
 
 Sometimes people who should be supporting one another become the greatest sources of pain in each other's lives.
 
@@ -357,49 +476,159 @@ Instead, become an instrument of peace, reconciliation, encouragement, and godly
 
 Romans 14:19 encourages us to pursue the things that make for peace and the things through which we can build one another up.
 
-## 9. LOVE DOES NOT MEAN APPROVING OF EVIL
+## 9. LOVE IS THE MARK OF THOSE WHO BELONG TO CHRIST
 
-Some people misunderstand the biblical instruction to love others.
+One of the greatest misunderstandings among believers is the failure to distinguish between hating evil and hating the people who practice it. We may strongly oppose someone's actions, stand against injustice, reject witchcraft, and condemn wickedness without allowing hatred to take control of our hearts.
 
-They assume that loving someone means agreeing with everything that person does, tolerating wrongdoing, or allowing people to take advantage of them.
+Why? Because God is love, and those who belong to Him must learn to live in love.
 
-That is not what the Bible teaches.
+In Matthew 22:37–39, Jesus identified the greatest commandments:
 
-God loves humanity, but He does not approve of sin.
+> Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. 
+>
+> This is the first and great commandment.
+>
+> And the second is like unto it, Thou shalt love thy neighbour as thyself.
 
-Jesus demonstrated compassion towards sinners while continually calling them to repentance.
+These commandments summarize the foundation of how we are expected to relate to God and to other human beings. Our love for God must be reflected in how we treat people. We cannot claim to love God while deliberately nurturing hatred towards those He created.
 
-In John 8:11, after addressing the woman accused of adultery, Jesus told her:
+Jesus also said in John 13:34–35 that His disciples must love one another, and that people would recognize them as His disciples by their love. Therefore, love is not merely a Christian virtue we practice when circumstances are favourable. It is a defining mark of our identity in Christ.
+
+### Do not rejoice when your enemy suffers
+
+Consider how some people respond when someone who has wronged them experiences hardship. Instead of showing compassion, they become happy. Some say, "God has finally repaid them for what they did to me." Others follow the person's life, waiting to hear about their downfall. Some even pray that their enemies will become sick, lose everything, suffer accidents, or die.
+
+Sadly, such attitudes can sometimes be heard even in Christian testimonies and prayer meetings.
+
+But what does this reveal about the condition of our hearts?
+
+If someone who hates you experiences suffering, should that become a reason for celebration? If someone who once persecuted you loses their livelihood, becomes sick, or goes through a painful experience, should you rejoice because you believe God is punishing them on your behalf?
+
+Remember what Scripture teaches us in Proverbs 24:17–18:
+
+> Rejoice not when thine enemy falleth, and let not thine heart be glad when he stumbleth:
+>
+> Lest the LORD see it, and it displease him, and he turn away his wrath from him.
+
+This is a serious warning. God does not want us to develop hearts that celebrate another person's suffering. Even when someone has treated us terribly, we must not allow their downfall to become our source of happiness.
+
+We must also be careful not to interpret every misfortune that happens to someone who wronged us as God's punishment or repayment. We do not know everything God is doing in another person's life, nor have we been appointed to monitor how He deals with those who offend us.
+
+**Leave vengeance to God, and do not spend your life following your enemies to see whether He has punished them.**
+
+Romans 12:19 (KJV) says:
+
+> Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.
+
+Notice that God does not tell us to become spectators of another person's suffering. He tells us not to avenge ourselves and to leave vengeance to Him. Our responsibility is to remain faithful to Him, walk in righteousness, and refuse to repay evil with evil.
+
+### Your real enemy is not the person you can see
+
+We must understand something fundamental about spiritual warfare: **no human being is our ultimate enemy.**
+
+Ephesians 6:12 (KJV) says:
+
+> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
+
+Our real enemy is the devil and the spiritual forces of darkness that oppose God's purposes. Human beings may become instruments through which evil is carried out, but that does not make them the ultimate enemy.
+
+Consider someone who practices witchcraft and seeks to harm another person. We must never approve of witchcraft or participate in it. We must resist evil and seek God's protection. However, the person practicing witchcraft is still a human being created by God, someone who needs to be delivered from deception and brought to salvation.
+
+The same applies to someone who sends spiritual attacks against you, persecutes you, or deliberately seeks your destruction. You must not become like them by developing a desire to see them destroyed.
+
+This principle applies to every human being, regardless of the evil they have committed. Even a thief, a violent robber, a murderer, or someone who has repeatedly harmed innocent people is still a human being created by God. We must never conclude that such a person deserves to die simply because of the evil they have committed. Their actions deserve condemnation, and they must be held accountable for their crimes, but they also need an opportunity to encounter Christ, repent, and receive salvation.
+
+Consider the thief who breaks into someone's home, terrorises a family, and steals their possessions. We should stand with the victims, seek justice, and ensure that the offender is held accountable. However, should our desire be for that thief to be killed, or should we desire that they abandon their wickedness and become a transformed person? What if that same person encounters Christ, repents, and becomes a testimony of God's saving grace?
+
+Remember the thief who was crucified alongside Jesus. In Luke 23:39–43, one of the criminals initially mocked Jesus, but the other acknowledged his wrongdoing and asked Jesus to remember him when He came into His kingdom. Jesus responded by assuring him of paradise. Even at the point of death, a criminal who recognized his need for mercy was not beyond the reach of God's grace.
+
+This should remind us that no human being is beyond the possibility of repentance while they are alive. We must not appoint ourselves to determine who deserves an opportunity to receive salvation and who deserves to perish. That judgment belongs to God.
+
+Therefore, even when dealing with people who commit terrible crimes, our desire should be that they stop doing evil, take responsibility for their actions, and turn to God. We can demand justice for victims without wishing death upon offenders. We can support the protection of society while praying for the transformation of those who threaten it.
+
+**The thief needs salvation, the murderer needs salvation, the witch needs salvation, the persecutor needs salvation, and even the person who has made your life miserable needs salvation. None of them is beyond the reach of God's grace.**
+
+### Be careful what you pray against people
+
+One practice that deserves serious reflection among believers is the tendency to pray what is commonly called "**back to sender**."
+
+When someone believes that another person has sent a spiritual attack against them, they may pray that the attack returns to its sender. Some even specifically ask God to kill the person they believe is practicing witchcraft against them.
+
+But have we stopped to consider what we are asking God to do?
+
+If the person we believe is attacking us is themselves deceived, enslaved by evil, or being used to accomplish the enemy's agenda, why would our desire be for that person to die rather than to be delivered and saved?
+
+We must distinguish between resisting the spiritual forces of darkness and wishing destruction upon human beings. Our prayers should be directed towards God for protection, deliverance, the defeat of evil, and the salvation of those who are practicing it.
+
+We should pray against the works of darkness, not desire the destruction of the people who have become involved in them.
+
+Jesus demonstrated this attitude even towards those who crucified Him. Luke 23:34 (KJV) records His words:
+
+> Father, forgive them; for they know not what they do.
+
+Think about the significance of that moment. Jesus was being subjected to injustice and cruelty, yet He did not call upon the Father to destroy those responsible. He prayed for their forgiveness.
+
+If our Lord could demonstrate such compassion towards those who were participating in His crucifixion, what excuse do we have for wishing death upon people who have wronged us?
+
+This does not mean that wickedness should go unchallenged or that those who commit crimes should escape justice. It means that we must not confuse the punishment of wrongdoing with hatred towards the person who committed it. We can desire justice while still desiring that the offender repents and receives salvation.
+
+### Remember that salvation is a gift of grace
+
+Sometimes, we forget that the people we condemn also need the same grace that saved us.
+
+None of us earned salvation through our own goodness. We are saved through the grace of God, not because we were more deserving than other people.
+
+Ephesians 2:8–9 (KJV) reminds us:
+
+> For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+>
+> Not of works, lest any man should boast.
+
+Consider the Apostle Paul. Before becoming one of the greatest servants of the Gospel, he persecuted Christians and participated in efforts to destroy the early Church. Yet God did not consider him beyond redemption. Christ transformed his life and made him an instrument for the advancement of the Gospel.
+
+In 1 Timothy 1:13–16, Paul reflects on the mercy he received despite his former life as a blasphemer, persecutor, and violent man. His testimony demonstrates that God's grace can reach people whose actions we might consider beyond forgiveness.
+
+What if the person you are praying to die is someone God intends to transform? What if the person you regard as your greatest enemy could one day become a witness of God's saving grace?
+
+We must never appoint ourselves to decide that another human being is beyond redemption.
+
+God desires people to repent and receive salvation. Second Peter 3:9 reminds us that He is not willing that any should perish, but that all should come to repentance.
+
+Therefore, rather than praying for witches to die, pray that they will abandon witchcraft and turn to God. Rather than rejoicing when persecutors suffer, pray that they will encounter Christ. Rather than wishing destruction upon those who hate you, ask God to deliver them from evil and bring them to repentance.
+
+### Love does not mean approving of evil
+
+Loving people does not mean agreeing with everything they do, tolerating wrongdoing, or abandoning justice. God loves humanity, but He does not approve of sin.
+
+Jesus demonstrated compassion towards sinners while calling them to repentance. In John 8:11, after addressing the woman accused of adultery, He told her:
 
 > Go, and sin no more.
 
-Notice the balance.
+He did not treat her as someone beyond redemption, but neither did He approve of her sin.
 
-He did not condemn her as though she were beyond redemption, but neither did He tell her that her actions were acceptable.
+This is the balance we must learn. We can stand against witchcraft without hating those who practice it. We can condemn corruption without wishing death upon corrupt individuals. We can oppose murder, abuse, injustice, and every form of wickedness while still desiring the salvation of those responsible.
 
-This is how we should approach people.
+We can seek justice without vengeance. We can resist evil without becoming evil ourselves.
 
-We can love someone while disagreeing with their actions.
+**The evidence of God's love in us should not be measured only by how kindly we treat those who love us, but also by how we respond to those who oppose us.**
 
-We can pray for someone while maintaining appropriate boundaries.
+Jesus said in Matthew 5:44 (KJV):
 
-We can forgive someone without restoring the same level of trust.
+> But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you.
 
-We can desire someone's salvation while insisting that they take responsibility for their wrongdoing.
+This is not an easy command, but it reveals the kind of love Christ expects His followers to demonstrate.
 
-We can stand against witchcraft, corruption, abuse, murder, injustice, and every other form of evil without wishing destruction upon the people involved.
+Do not wish for your enemy to die. Pray that they will find life in Christ. Do not celebrate their destruction. Desire their repentance. Do not become obsessed with how God will repay them. Concentrate on walking faithfully with Him.
 
-Our responsibility is to stand for truth, righteousness, justice, and mercy.
+Remember: **God created human beings, Christ died for the salvation of humanity, and the devil seeks to destroy it. Do not allow the enemy to turn you against the very people God desires to save.**
 
-Micah 6:8 reminds us that God requires us to do justly, love mercy, and walk humbly with Him.
-
-We must never confuse love with compromise or forgiveness with permission to continue doing wrong.
+If we truly belong to Christ, our lives must reflect His love.
 
 ## 10. EXAMINE YOUR HEART: ARE YOU WALKING IN LOVE?
 
 Before pointing fingers at other people, we must examine ourselves.
 
-It is easy to identify hatred in someone else's heart while failing to recognise it in our own.
+It is easy to identify hatred in someone else's heart while failing to recognize it in our own.
 
 You may dislike someone because of what they did to you five years ago.
 
@@ -421,7 +650,7 @@ First John 4:20 (KJV) says:
 
 This is a powerful reminder that our love for God must be reflected in how we treat other people.
 
-Christianity is not merely about attending church, memorising Scripture, praying loudly, or participating in ministry.
+Christianity is not merely about attending church, memorizing Scripture, praying loudly, or participating in ministry.
 
 It is also about allowing the character of Christ to be formed in us.
 
@@ -513,7 +742,7 @@ Never conclude that someone is beyond God's mercy.
 
 There is something important we must understand about God's mercy: **The fact that God has not yet punished someone for their wickedness does not mean that He approves of what they are doing.**
 
-Sometimes we look at people who practise evil, oppress others, deceive their neighbours, practise witchcraft, commit injustices, and live in rebellion against God. We wonder why they continue to prosper while those who seek to live righteously experience difficulties.
+Sometimes we look at people who practice evil, oppress others, deceive their neighbours, practice witchcraft, commit injustices, and live in rebellion against God. We wonder why they continue to prosper while those who seek to live righteously experience difficulties.
 
 Some even conclude that God does not see what is happening.
 
@@ -579,79 +808,95 @@ And do not assume that because someone has escaped the consequences of their act
 
 **The time of mercy is an opportunity to repent. It is not a licence to continue in wickedness.**
 
-## 14. THE WICKED ARE NOT IMMUNE TO DEATH OR THE CONSEQUENCES OF THEIR ACTIONS
+## 14. THE WICKED ARE NOT IMMUNE TO DEATH, BUT THE RIGHTEOUS ARE SECURE IN GOD'S HANDS
 
-Another important truth we must understand is that no human being has control over the day of their death.
+Another important truth we must understand is that **no human being has control over the day of their death.** People sometimes live as though they have unlimited time. They postpone repentance, continue practicing evil, oppress others, and assume that they will always have another opportunity to change.
 
-People sometimes live as though they have unlimited time. They postpone repentance, continue practising evil, oppress others, and assume that they will always have another opportunity to change.
+But life is fragile. Death can come unexpectedly, and nobody can guarantee that they will have another day to correct their ways.
 
-But life is fragile.
-
-Death does not make appointments with people according to their plans. It can come unexpectedly, and nobody can guarantee that they will have another day to correct their ways.
-
-Ecclesiastes 9:12 (KJV) says:
+**Ecclesiastes 9:12 (KJV) says:**
 
 > For man also knoweth not his time: as the fishes that are taken in an evil net, and as the birds that are caught in the snare; so are the sons of men snared in an evil time, when it falleth suddenly upon them.
 
-This is a sobering reminder that human beings do not control their appointed time.
+This is a sobering reminder that human beings do not control their appointed time. A person may be wealthy, powerful, influential, feared, or surrounded by security, but none of these things makes them immune to death.
 
-A person may be wealthy, powerful, influential, feared, or surrounded by security, but none of these things makes them immune to death.
+**The wicked may appear powerful and untouchable, but their lives are still fragile.** They can perish unexpectedly, regardless of their wealth, influence, pride, or earthly achievements. They cannot command death to stay away, nor can they use their power to escape the judgment of God.
 
-The wicked are not exempt from mortality. Their influence, wealth, connections, and earthly power cannot guarantee that they will escape the consequences of their actions or the final judgment of God.
+Consider what Job says about those who exalt themselves through pride:
 
-Psalm 37:35–36 describes the apparent prosperity of the wicked, only for them to pass away and no longer be found.
+**Job 20:6–7 (KJV):**
 
-This is why we should never envy wicked people simply because they appear to prosper.
+> Though his excellency mount up to the heavens, and his head reach unto the clouds;  
+> Yet he shall perish for ever like his own dung: they which have seen him shall say, Where is he?
 
-Their present circumstances do not tell the entire story.
+What a powerful warning! A person may exalt themselves as though they are untouchable. They may intimidate others, boast about their power, oppress the innocent, and believe that nobody can challenge them. Their pride may appear to reach the heavens, but they are still mortal. Their earthly greatness cannot protect them from death or the judgment of God.
 
-At the same time, we must recognise that God's intervention and preservation are real. There are situations in which God protects people from danger, frustrates the plans of the enemy, and preserves their lives because He has purposes to accomplish through them.
+Psalm 37:35–36 also describes the wicked person who appears prosperous and firmly established, yet passes away and can no longer be found.
+
+This is why we should never envy wicked people simply because they appear to prosper. Their present circumstances do not tell the entire story. Neither should we conclude that their apparent success means God approves of their conduct. God's patience must never be mistaken for His approval.
+
+### The righteous are kept in the hands of God
+
+There is, however, another dimension we must understand: **the righteous have a divine protector.** Those who belong to God are not left to the mercy of evil, wicked people, or the schemes of the enemy. Their lives are in God's hands, and He is able to preserve them from dangers that human strength cannot overcome.
+
+This does not mean that believers will never experience danger, persecution, suffering, or even physical death. Scripture records the deaths of faithful servants of God. Rather, it means that no evil power is sovereign over the life of a person who belongs to God. Their times are in His hands, and their eternal destiny is secure in Christ.
+
+**Psalm 31:15 (KJV) says:**
+
+> My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.
+
+Notice the confidence expressed in this passage. The psalmist recognizes that his life is in God's hands and looks to Him for deliverance from his enemies.
+
+God can frustrate the plans of those who seek to destroy the righteous. He can expose secret plots, provide protection, open unexpected ways of escape, and preserve His servants to accomplish His purposes.
 
 Consider Paul.
 
-In Acts 23:12–24, a group of people plotted to kill him, but their plan was discovered, and arrangements were made to protect him. God preserved Paul through circumstances that allowed him to continue fulfilling his calling.
+In Acts 23:12–24, a group of people plotted to kill him, but their plan was discovered, and arrangements were made to protect him. In Acts 27, Paul also survived a dangerous shipwreck. God had already revealed that he would stand before Caesar (Acts 27:24), and his life was preserved through that difficult experience.
 
-In Acts 27, Paul also survived a dangerous shipwreck. God had already revealed that he would stand before Caesar (Acts 27:24), and his life was preserved through that difficult experience.
+These accounts demonstrate God's sovereignty and His ability to preserve His people even when they face circumstances that appear impossible to overcome.
 
-These accounts demonstrate God's sovereignty and His ability to preserve people in accordance with His purposes.
+**The righteous are not protected because they are stronger than their enemies, but because their lives are in the hands of the Almighty God.**
 
-However, we must not turn this truth into the assumption that every person who dies was necessarily abandoned by God, or that every person who survives must have a special earthly assignment. We do not know all the reasons behind every event.
+And even when a believer faces physical death, death does not have the final victory over them. Jesus Christ has conquered death, and those who belong to Him have the promise of eternal life.
 
-What we can confidently affirm is that life belongs to God, and our days are in His hands.
+**John 11:25–26 (KJV) says:**
 
-Psalm 31:15 (KJV) says:
+> Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:  
+> And whosoever liveth and believeth in me shall never die. Believest thou this?
 
-> My times are in thy hand.
+This is the difference between merely having physical life and possessing eternal life through Christ. The body may die, but the believer's life in Christ cannot be destroyed. Death cannot separate them from the love of God (Romans 8:38–39).
 
-This should make every person examine their relationship with God.
+We must therefore understand that **the wicked cannot secure their lives through earthly power, while the righteous can rest in the protection and promises of God.** The wicked may perish in their pride, but those who belong to Christ have a hope that extends beyond the grave.
 
-Do not wait until tragedy strikes before you think about repentance.
+However, we must not turn this truth into the assumption that every person who dies was necessarily abandoned by God, or that every person who survives must have a special earthly assignment. We do not know all the reasons behind every event. What we can confidently affirm is that God remains sovereign, our times are in His hands, and eternal life belongs to those who are in Christ.
 
-Do not assume that because you are alive today, you will automatically have another opportunity tomorrow.
+### Do not mistake God's patience for permission to continue in wickedness
 
-Do not continue practising wickedness because you have not yet experienced judgment.
+This truth should make every person examine their relationship with God.
 
-And do not celebrate when someone who has wronged you encounters death or misfortune.
+Do not wait until tragedy strikes before you think about repentance. Do not assume that because you are alive today, you will automatically have another opportunity tomorrow. Do not continue practicing wickedness simply because you have not yet experienced its consequences.
+
+A wicked person may appear to escape accountability for a season, but that does not mean they have escaped God's judgment. Likewise, a righteous person should not live in fear as though evil has the final authority over their life.
+
+And if someone has wronged you, do not celebrate when they encounter death or misfortune. Their death does not become your victory, nor does their suffering prove that you have been vindicated.
 
 Instead, pray that those who are walking in darkness will encounter the truth before it is too late.
 
-There is another dimension to this matter that we must understand spiritually.
+### Pray for the transformation of the wicked
 
 Sometimes people become instruments of wickedness because they have surrendered themselves to deception, hatred, greed, jealousy, pride, or other forms of evil. The enemy exploits these weaknesses to advance his destructive agenda.
 
-Yet God can still call such people to repentance.
+Yet God can still call such people to repentance. The very person who has been misused by the enemy can become a testimony of God's transforming power.
 
-The very person who has been misused by the enemy can become a testimony of God's transforming power.
+This is why we should not make someone's present wickedness the final definition of their life. We must hate the evil they practice while still desiring that they turn away from it.
 
-This is why we should not make someone's present wickedness the final definition of their life.
-
-We must hate the evil they practise while still desiring that they turn away from it.
-
-**Do not pray for the destruction of the person when you can pray for the destruction of the evil controlling their actions and for their deliverance, repentance, and salvation.**
+**Do not pray for the destruction of the person when you can pray for the destruction of the evil influencing their actions, and for their deliverance, repentance, and salvation.**
 
 Remember, the same God who rescued us from darkness is able to reach others who are still walking in it.
 
-Let us therefore use the time we have to pursue righteousness, extend mercy, stand against evil, and call people to repentance.
+Let us therefore use the time we have to pursue righteousness, extend mercy, stand against evil, and call people to repentance. The wicked should not be envied, their pride should not intimidate us, and their present power should not make us fear them as though they were greater than God.
+
+**The life of the wicked is not beyond God's judgment, and the life of the righteous is not beyond God's protection. Above all, those who belong to Christ have a hope that even death cannot take away.**
 
 ## CONCLUSION: DO NOT BECOME WHAT YOU HATE
 
@@ -677,14 +922,14 @@ Remember:
 
 - Your neighbour is not your ultimate enemy.
 - Someone who has wronged you is not your ultimate enemy.
-- Someone who practises witchcraft is still a human being in need of repentance.
+- Someone who practices witchcraft is still a human being in need of repentance.
 - Someone who has committed terrible acts must face justice, but is not beyond God's ability to save.
 - Someone who holds a different religious belief should not become an object of your hatred.
 - Your responsibility is to resist evil, pursue righteousness, and reflect the character of Christ.
 
 The real enemy of humanity is Satan, the deceiver and father of lies.
 
-Let us stop fighting one another and recognise the greater battle against evil.
+Let us stop fighting one another and recognize the greater battle against evil.
 
 **HATE EVIL. LOVE PEOPLE. STAND FOR TRUTH. PURSUE JUSTICE. FORGIVE OTHERS. AND NEVER STOP PRAYING FOR THE SALVATION OF HUMANITY.**
 
